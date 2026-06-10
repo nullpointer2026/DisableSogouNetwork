@@ -1,6 +1,10 @@
 # 🛡️ DisableSogouNetwork
 
-> 一键彻底阻断**搜狗输入法**（拼音 / 五笔）的所有联网行为，**不影响本地打字与词库切换**。
+> 一键彻底阻断**搜狗输入法一键彻底阻断**搜狗输入法换**。
+>
+> 一键彻底禁止搜狗输入法联网的脚本
+>
+> #止搜狗输入法联网
 
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-5391FE?logo=powershell&logoColor=white)](https://github.com/PowerShell/PowerShell)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://www.microsoft.com/windows)
